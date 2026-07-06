@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+.env
+data/*.csv
+!data/sample_patient_breast_cancer.json
+models/*.joblib
+models/*.png
+models/*.json
+!models/.gitkeep
+.DS_Store
